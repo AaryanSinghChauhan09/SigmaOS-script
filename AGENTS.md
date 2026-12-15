@@ -1,0 +1,31 @@
+# AGENTS.md — SigmaOS-script
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
+## Rules
+
+- No unsafe code (`#![forbid(unsafe_code)]`-equivalent discipline).
+- No hardcoded secrets — env vars or secret manager only.
+- GPL-3.0-or-later. SigmaOS identity only; no upstream project references.
+- Single `main` branch; feature branches only for work needing tests.
+- Tests follow AAA pattern.
+- Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
+- NO DEMO & NO STUB — real working code only.
+- Fidelity target: byte-identical observable behaviour vs the reference
+  tool where applicable.
+
+## Component notes
+
+- util-linux `script(1)` typescript recorder on `portable-pty`.
+- Header/footer formats and `<not executed on terminal>` marker match
+  util-linux 2.39.x; timing file uses v1 `<delay> <bytes>` records.
+- `-E never` wraps the child with `stty -echo` (pty line discipline).
+- portable-pty's writer `Drop` injects `\n`+VEOF — intentionally leaked
+  via `mem::forget` so the typescript stays clean.

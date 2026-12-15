@@ -1,0 +1,22 @@
+[component]
+name = "SigmaOS-script"
+kind = "library"
+version = "0.1.0"
+format = "rust"
+id = "script"
+license = "GPL-3.0-or-later"
+description = "script(1)-compatible terminal session recorder: real pty via portable-pty, typescript header/footer, -c/-q/-e/-f/-I/-O/-B/-T/-t/-E, timing v1 records"
+
+[component.metadata]
+category = "system"
+branch = "main"
+docs = "README.md"
+
+[contract]
+provides = ["script", "sigmaos-script"]
+depends_on = []
+
+[maturity]
+status = "stable"
+test_evidence = "cargo test: 8 unit + 5 CLI tests green; typescript byte-identical vs util-linux script 2.39.3 (modulo timestamps); clippy -D warnings clean; fmt clean"
+next_milestone = "window-size propagation (SIGWINCH), --shell option, log-timing v2"
