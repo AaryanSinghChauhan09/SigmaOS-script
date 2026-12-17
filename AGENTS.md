@@ -29,3 +29,7 @@ cargo fmt --check
 - `-E never` wraps the child with `stty -echo` (pty line discipline).
 - portable-pty's writer `Drop` injects `\n`+VEOF — intentionally leaked
   via `mem::forget` so the typescript stays clean.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-script-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
