@@ -1,6 +1,6 @@
 ---
 name: sigmaos-script-maintenance
-description: Maintain SigmaOS-script (system): script(1)-compatible terminal session recorder: real pty via portable-pty, typescript header/footer, -c/-q/-e/-f/-I/-O/-B/-T/-t/-E, timing v1 records
+description: "Maintain SigmaOS-script (system): script(1)-compatible terminal session recorder: real pty via portable-pty, typescript header/footer, -c/-q/-e/-f/-I/-O/-B/-T/-t/-E, timing v1 records"
 ---
 
 # SigmaOS-script Maintenance & Parity Skill
