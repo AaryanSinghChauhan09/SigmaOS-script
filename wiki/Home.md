@@ -4,7 +4,7 @@ script(1)-compatible terminal session recorder: real pty via portable-pty, types
 
 ## Overview
 
-`SigmaOS-script` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-script` — script(1)-compatible terminal session recorder: real pty via portable-pty, typescript header/footer, -c/-q/-e/-f/-I/-O/-B/-T/-t/-E, timing v1 records. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
