@@ -41,3 +41,9 @@ typescript output vs util-linux `script` 2.39.3 (timestamps aside).
 
 `Opts`, `Echo`, `parse_args`, `header_line`, `footer_line`,
 `timing_record`, `run`.
+
+## See Also
+
+- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
+- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
