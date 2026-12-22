@@ -6,7 +6,7 @@ script(1)-compatible terminal session recorder: real pty via portable-pty, types
 
 SigmaOS-script is a SigmaOS component. **Kind:** library · **Category:** system
 
-**Provides:** `script` `sigmaos-script`
+**Provides:** `script`, `sigmaos-script`
 
 **Depends on:** (none)
 
