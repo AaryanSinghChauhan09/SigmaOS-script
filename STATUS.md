@@ -24,7 +24,7 @@
 
 ## What's next
 
-- **Declared maturity:** `stable`
+- **Declared maturity:** `Stable`
 - **Next milestone:** window-size propagation (SIGWINCH), --shell option, log-timing v2
 - **Test evidence:** cargo test: 8 unit + 5 CLI tests green; typescript byte-identical vs util-linux script 2.39.3 (modulo timestamps); clippy -D warnings clean; fmt clean
 - Declared next milestone: window-size propagation (SIGWINCH), --shell option, log-timing v2
