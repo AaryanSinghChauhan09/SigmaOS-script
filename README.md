@@ -42,6 +42,12 @@ typescript output vs util-linux `script` 2.39.3 (timestamps aside).
 `Opts`, `Echo`, `parse_args`, `header_line`, `footer_line`,
 `timing_record`, `run`.
 
+## What's next
+
+- Declared next milestone: window-size propagation (SIGWINCH), --shell option, log-timing v2
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
