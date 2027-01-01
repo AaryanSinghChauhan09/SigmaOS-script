@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: script(1)-compatible terminal session recorder
- script(1)-compatible terminal session recorder
+ SigmaOS component: script(1)-compatible terminal session recorder
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
