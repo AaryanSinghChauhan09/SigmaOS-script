@@ -1,0 +1,1 @@
+**SigmaOS-script** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-script) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-script/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)

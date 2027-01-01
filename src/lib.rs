@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! script(1)-compatible terminal session recorder.
 //!
 //! Runs a command (or the user's shell) inside a real pseudo-terminal

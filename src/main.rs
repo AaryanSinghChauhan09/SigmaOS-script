@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! script — sigmaos-dpkg-query sibling: typescript session recorder.
 
 use sigmaos_script as s;
