@@ -1,6 +1,7 @@
 ## SigmaOS-script
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-script — Development Plan
 - [script_Wiki](script_Wiki.md) — SigmaOS-script Component Wiki
 
 ## Fleet
